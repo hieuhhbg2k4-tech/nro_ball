@@ -82,3 +82,10 @@ jobs:
         with:
           name: ios-build-log
           path: ios_build.log
+
+      - name: Print Build Log Tail to Summary
+        if: always()
+        run: |
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 60 ios_build.log >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY

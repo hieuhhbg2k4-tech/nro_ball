@@ -66,6 +66,7 @@ public class NhanVat {
 
     private final float trongLuc = -0.5f;
     private float tocDoDiChuyen = 7f;
+    public static float modSpeed = 1f;
 
     private final float tiLe = 0.5f;
 
@@ -628,9 +629,9 @@ public class NhanVat {
             return;
         }
         if (veHUD.dangBienKhi) {
-            tocDoDiChuyen = 9.5f;
+            tocDoDiChuyen = 9.5f * modSpeed;
         } else {
-            tocDoDiChuyen = 7f;
+            tocDoDiChuyen = 7f * modSpeed;
         }
         if (veHUD.timeSauBienKhi < 0.6f && veHUD.timeSauBienKhi > 0) {
             if (veHUD.timeSauBienKhi > 0.35f) {
