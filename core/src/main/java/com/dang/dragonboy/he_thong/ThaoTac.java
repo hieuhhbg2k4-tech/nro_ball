@@ -111,25 +111,50 @@ public class ThaoTac extends InputAdapter {
                     }
                     break;
                 case Input.Keys.F1:
-                    hud.setTinNhanPet("MOD: [F2] Speed x3 | [F3] Full HP/KI | [F4] +1Tr Vang/+1K Ngoc/+500K SM | [F5] Dich chuyen cong map", 4f);
+                    hud.setTinNhanPet("MOD: [J] Trai | [K] Giua (Nha/Aru) | [L] Phai | [C] Speed x3 | [H] Full HP/KI | [B] +Vang/Ngoc/SM", 5f);
                     break;
+                case Input.Keys.J:
+                    nhanVat.datToaDo(-40f, 175f);
+                    hud.setTinNhanPet("MOD: Dich chuyen sang khu trai [J]", 2f);
+                    break;
+                case Input.Keys.K:
+                    if (hud.mapHienTai != null && hud.mapHienTai.getChieuRongMap() < 1500f) {
+                        nhanVat.datToaDo(850f, 175f);
+                        hud.setTinNhanPet("MOD: Den cong Lang Aru [K] - bam ENTER de ra!", 2.5f);
+                    } else {
+                        nhanVat.datToaDo(675f, 175f);
+                        hud.setTinNhanPet("MOD: Den cong giua Nha Gohan [K] - bam ENTER de vao!", 2.5f);
+                    }
+                    break;
+                case Input.Keys.L:
+                    if (hud.mapHienTai != null && hud.mapHienTai.getChieuRongMap() < 1500f) {
+                        nhanVat.datToaDo(850f, 175f);
+                        hud.setTinNhanPet("MOD: Den cong phai Lang Aru [L] - bam ENTER de ra!", 2.5f);
+                    } else {
+                        nhanVat.datToaDo(2415f, 175f);
+                        hud.setTinNhanPet("MOD: Dich chuyen sang khu phai [L]", 2f);
+                    }
+                    break;
+                case Input.Keys.C:
                 case Input.Keys.F2:
                     NhanVat.modSpeed = (NhanVat.modSpeed == 1f) ? 3f : 1f;
-                    hud.setTinNhanPet(NhanVat.modSpeed > 1f ? "MOD: Da bat Speed x3!" : "MOD: Da tat Speed x3", 3f);
+                    hud.setTinNhanPet(NhanVat.modSpeed > 1f ? "MOD: Da bat Speed x3 [C]!" : "MOD: Da tat Speed x3 [C]", 3f);
                     break;
+                case Input.Keys.H:
                 case Input.Keys.F3:
                     if (hud.getDuLieuNguoiChoi() != null) {
                         hud.getDuLieuNguoiChoi().setHpHienTai(hud.getDuLieuNguoiChoi().getHpToiDa());
                         hud.getDuLieuNguoiChoi().setKiHienTai(hud.getDuLieuNguoiChoi().getKiToiDa());
-                        hud.setTinNhanPet("MOD: Da hoi day HP & KI!", 3f);
+                        hud.setTinNhanPet("MOD: Da hoi day HP & KI [H]!", 3f);
                     }
                     break;
+                case Input.Keys.B:
                 case Input.Keys.F4:
                     if (hud.getDuLieuNguoiChoi() != null) {
                         hud.getDuLieuNguoiChoi().tangVang(1_000_000L);
                         hud.getDuLieuNguoiChoi().tangNgoc(1_000L);
                         hud.getDuLieuNguoiChoi().tangSucManh(500_000L);
-                        hud.setTinNhanPet("MOD: +1.000.000 Vang, +1.000 Ngoc, +500.000 Suc manh!", 3f);
+                        hud.setTinNhanPet("MOD: +1Tr Vang, +1K Ngoc, +500K SM [B]!", 3f);
                     }
                     break;
                 case Input.Keys.F5:
@@ -138,7 +163,7 @@ public class ThaoTac extends InputAdapter {
                         nhanVat.datToaDo(2415f, 175f);
                         hud.setTinNhanPet("MOD: Dich chuyen toi cong ben phai!", 3f);
                     } else {
-                        nhanVat.datToaDo(650f, 175f);
+                        nhanVat.datToaDo(675f, 175f);
                         hud.setTinNhanPet("MOD: Dich chuyen ve cong Nha Gohan / Lang Aru (bam ENTER)!", 3f);
                     }
                     break;
