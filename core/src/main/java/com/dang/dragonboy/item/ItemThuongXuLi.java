@@ -16,7 +16,19 @@ public class ItemThuongXuLi {
     private static final Map<String, Map<LoaiItem, int[]>> CHISO_ITEM = new HashMap<>();
     private static final Map<String, Map<LoaiItem, Long>> SMYC_ITEM = new HashMap<>();
 
-    private record ItemInfo(String id, LoaiItem loai, String hanhTinh) {}
+    private static class ItemInfo {
+        private final String id;
+        private final LoaiItem loai;
+        private final String hanhTinh;
+        ItemInfo(String id, LoaiItem loai, String hanhTinh) {
+            this.id = id;
+            this.loai = loai;
+            this.hanhTinh = hanhTinh;
+        }
+        String id() { return id; }
+        LoaiItem loai() { return loai; }
+        String hanhTinh() { return hanhTinh; }
+    }
     private static final Map<String, ItemInfo> TEN_TO_INFO = new HashMap<>();
 
     static {
