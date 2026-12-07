@@ -15,6 +15,7 @@ createIPA.dependsOn build
 
 robovm {
   archs = "arm64"
+  iosSkipSigning = !project.hasProperty("signIos")
 }
 
 dependencies {

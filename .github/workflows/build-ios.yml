@@ -37,6 +37,7 @@ jobs:
           IOS_PROVISION_BASE64: ${{ secrets.IOS_PROVISION_BASE64 }}
         run: |
           chmod +x gradlew
+          set -o pipefail
           if [ -n "$IOS_P12_BASE64" ] && [ -n "$IOS_PROVISION_BASE64" ]; then
             KEYCHAIN_PATH="$RUNNER_TEMP/app-signing.keychain-db"
             KEYCHAIN_PASS=$(openssl rand -base64 16)
@@ -49,9 +50,9 @@ jobs:
             security set-key-partition-list -S apple-tool:,apple: -k "$KEYCHAIN_PASS" "$KEYCHAIN_PATH"
             mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
             echo "$IOS_PROVISION_BASE64" | base64 --decode > ~/Library/MobileDevice/Provisioning\ Profiles/nroball.mobileprovision
-            ./gradlew :ios:createIPA --no-daemon
+            ./gradlew :ios:createIPA -PsignIos=true --no-daemon 2>&1 | tee ios_build.log
           else
-            ./gradlew :ios:createIPA -Probovm.iosSkipSigning=true --no-daemon
+            ./gradlew :ios:createIPA --no-daemon 2>&1 | tee ios_build.log
           fi
 
       - name: Upload IPA to TestFlight (if App Store Connect secrets set)
@@ -74,3 +75,10 @@ jobs:
         with:
           name: NRO-BALL-iOS-IPA
           path: ios/build/robovm/*.ipa
+
+      - name: Upload Build Log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-log
+          path: ios_build.log
