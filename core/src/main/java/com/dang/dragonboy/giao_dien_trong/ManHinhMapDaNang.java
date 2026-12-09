@@ -91,6 +91,8 @@ public class ManHinhMapDaNang implements Screen {
         this.camManager = thongtin.camManager;
         this.hud.mapHienTai = this.map;
         this.nhanVat.datToaDo(120, 180);
+        this.nhanVat.setDanhSachDat(this.map.LayDanhSachDat());
+        this.nhanVat.setGioiHanToaDo(this.map.getChieuRongMap(), this.map.getChieuCaoMap(), -200, 0);
         this.map.khoiTao(() -> {
             this.danhSachNpc = map.LayDanhSachNpc();
             this.npcTaiAnhMap = map.getNpcTaiAnhMap();
@@ -129,8 +131,8 @@ public class ManHinhMapDaNang implements Screen {
             }
         }
 
-        nhanVat.capNhat(delta, map.LayDanhSachDat());
-        camManager.capNhat(nhanVat.getX(), nhanVat.getY(), map.getChieuRongMap(), map.getChieuCaoMap());
+        nhanVat.capNhat();
+        camManager.updateMainCamera(nhanVat.getX(), nhanVat.getY(), map.getChieuRongMap(), map.getChieuCaoMap(), 0, 38 + 96);
         camManager.viewport.apply();
         batch.setProjectionMatrix(camManager.camera.combined);
 
@@ -189,7 +191,10 @@ public class ManHinhMapDaNang implements Screen {
         }
     }
 
-    @Override public void resize(int w, int h) { camManager.resize(w, h); }
+    @Override public void resize(int w, int h) {
+        camManager.viewport.update(w, h);
+        camManager.uiViewport.update(w, h, true);
+    }
     @Override public void pause() {}
     @Override public void resume() {}
     @Override public void hide() {}
