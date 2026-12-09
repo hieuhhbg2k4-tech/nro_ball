@@ -2871,6 +2871,8 @@ public class VeHUD {
             return "Làng Aru";
         } else if (mapHienTai instanceof MapDoiHoaCuc) {
             return "Đồi Hoa Cúc";
+        } else if (mapHienTai instanceof com.dang.dragonboy.xu_ly_map.MapDaNang) {
+            return ((com.dang.dragonboy.xu_ly_map.MapDaNang) mapHienTai).tenMap;
         }
         return null;
     }

@@ -1,0 +1,968 @@
+[
+  {
+    "id": 0,
+    "name": "Làng Aru",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 1,
+    "name": "Đồi hoa cúc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 2,
+    "name": "Thung lũng tre",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 3,
+    "name": "Rừng nấm",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 4,
+    "name": "Rừng xương",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 5,
+    "name": "Đảo Kamê",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 6,
+    "name": "Đông Karin",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 7,
+    "name": "Làng Mori",
+    "planetId": 1,
+    "safeZone": true
+  },
+  {
+    "id": 8,
+    "name": "Đồi nấm tím",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 9,
+    "name": "Thị trấn Moori",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 10,
+    "name": "Thung lũng Namếc",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 11,
+    "name": "Thung lũng Maima",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 12,
+    "name": "Vực maima",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 13,
+    "name": "Đảo Guru",
+    "planetId": 1,
+    "safeZone": true
+  },
+  {
+    "id": 14,
+    "name": "Làng Kakarot",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 15,
+    "name": "Đồi hoang",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 16,
+    "name": "Làng Plant",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 17,
+    "name": "Rừng nguyên sinh",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 18,
+    "name": "Rừng thông Xayda",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 19,
+    "name": "Thành phố Vegeta",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 20,
+    "name": "Vách núi đen",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 21,
+    "name": "Nhà Gôhan",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 22,
+    "name": "Nhà Moori",
+    "planetId": 1,
+    "safeZone": true
+  },
+  {
+    "id": 23,
+    "name": "Nhà Broly",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 24,
+    "name": "Trạm tàu vũ trụ",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 25,
+    "name": "Trạm tàu vũ trụ",
+    "planetId": 1,
+    "safeZone": true
+  },
+  {
+    "id": 26,
+    "name": "Trạm tàu vũ trụ",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 27,
+    "name": "Rừng Bamboo",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 28,
+    "name": "Rừng dương xỉ",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 29,
+    "name": "Nam Kamê",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 30,
+    "name": "Đảo Bulông",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 31,
+    "name": "Núi hoa vàng",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 32,
+    "name": "Núi hoa tím",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 33,
+    "name": "Nam Guru",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 34,
+    "name": "Đông Nam Guru",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 35,
+    "name": "Rừng cọ",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 36,
+    "name": "Rừng đá",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 37,
+    "name": "Thung lũng đen",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 38,
+    "name": "Bờ vực đen",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 39,
+    "name": "Vách núi Aru",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 40,
+    "name": "Vách núi Moori",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 41,
+    "name": "Vực Plant",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 42,
+    "name": "Vách núi Aru",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 43,
+    "name": "Vách núi Moori",
+    "planetId": 1,
+    "safeZone": false
+  },
+  {
+    "id": 44,
+    "name": "Vách núi Kakarot",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 45,
+    "name": "Thần điện",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 46,
+    "name": "Tháp Karin",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 47,
+    "name": "Rừng Karin",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 48,
+    "name": "Hành tinh Kaio",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 49,
+    "name": "Phòng tập thời gian",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 50,
+    "name": "Thánh địa Kaio",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 51,
+    "name": "Đấu trường",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 52,
+    "name": "Đại Hội Võ Thuật",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 53,
+    "name": "Tường thành 1",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 54,
+    "name": "Tầng 3",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 55,
+    "name": "Tầng 1",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 56,
+    "name": "Tầng 2",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 57,
+    "name": "Tầng 4",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 58,
+    "name": "Tường thành 2",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 59,
+    "name": "Tường thành 3",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 60,
+    "name": "Trại độc nhãn 1",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 61,
+    "name": "Trại độc nhãn 2",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 62,
+    "name": "Trại độc nhãn 3",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 63,
+    "name": "Trại lính Fide",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 64,
+    "name": "Núi dây leo",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 65,
+    "name": "Núi cây quỷ",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 66,
+    "name": "Trại qủy già",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 67,
+    "name": "Mê Cung Chết Chóc",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 68,
+    "name": "Thung lũng Nappa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 69,
+    "name": "Vực cấm",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 70,
+    "name": "Núi Appule",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 71,
+    "name": "Căn cứ Raspberry",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 72,
+    "name": "Thung lũng Raspberry",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 73,
+    "name": "Thung lũng chết",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 74,
+    "name": "Đồi cây Fide",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 75,
+    "name": "Khe núi tử thần",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 76,
+    "name": "Núi đá",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 77,
+    "name": "Rừng đá",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 78,
+    "name": "Lãnh địa Fize",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 79,
+    "name": "Núi khỉ đỏ",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 80,
+    "name": "Núi khỉ vàng",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 81,
+    "name": "Hang quỷ chim",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 82,
+    "name": "Núi khỉ đen",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 83,
+    "name": "Hang khỉ đen",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 84,
+    "name": "Siêu Thị",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 85,
+    "name": "Hành tinh M-2",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 86,
+    "name": "Hành tinh Polaris",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 87,
+    "name": "Hành tinh Cretaceous",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 88,
+    "name": "Hành tinh Monmaasu",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 89,
+    "name": "Hành tinh Rudeeze",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 90,
+    "name": "Hành tinh Gelbo",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 91,
+    "name": "Hành tinh Tigere",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 92,
+    "name": "Thành phố phía đông",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 93,
+    "name": "Thành phố phía nam",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 94,
+    "name": "Đảo Balê",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 95,
+    "name": "95",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 96,
+    "name": "Cao nguyên",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 97,
+    "name": "Thành phố phía bắc",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 98,
+    "name": "Ngọn núi phía bắc",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 99,
+    "name": "Thung lũng phía bắc",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 100,
+    "name": "Thị trấn Ginder",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 101,
+    "name": "101",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 102,
+    "name": "Nhà Bunma",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 103,
+    "name": "Võ đài Xên bọ hung",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 104,
+    "name": "Sân sau siêu thị",
+    "planetId": 0,
+    "safeZone": true
+  },
+  {
+    "id": 105,
+    "name": "Cánh đồng tuyết",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 106,
+    "name": "Rừng tuyết",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 107,
+    "name": "Núi tuyết",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 108,
+    "name": "Dòng sông băng",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 109,
+    "name": "Rừng băng",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 110,
+    "name": "Hang băng",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 111,
+    "name": "Đông Nam Karin",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 112,
+    "name": "Võ đài Hạt Mít",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 113,
+    "name": "Đại hội võ thuật",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 114,
+    "name": "Cổng Phi Thuyền",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 115,
+    "name": "Phòng Chờ",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 116,
+    "name": "Thánh địa Kaio",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 117,
+    "name": "Cửa Ải 1",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 118,
+    "name": "Cửa Ải 2",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 119,
+    "name": "Cửa Ải 3",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 120,
+    "name": "Phòng Chỉ Huy",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 121,
+    "name": "121",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 122,
+    "name": "Ngũ hành sơn",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 123,
+    "name": "Ngũ hành sơn",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 124,
+    "name": "Ngũ hành sơn",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 125,
+    "name": "125",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 126,
+    "name": "Thành phố Santa",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 127,
+    "name": "Cổng Phi Thuyền",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 128,
+    "name": "Bụng Mabư",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 129,
+    "name": "Đại hội võ thuật",
+    "planetId": 2,
+    "safeZone": true
+  },
+  {
+    "id": 130,
+    "name": "130",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 131,
+    "name": "Hành Tinh Yardart",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 132,
+    "name": "Hành Tinh Yardart 2",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 133,
+    "name": "Hành Tinh Yardart 3",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 134,
+    "name": "134",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 135,
+    "name": "Động hải tặc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 136,
+    "name": "Hang Bạch Tuộc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 137,
+    "name": "Động kho báu",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 138,
+    "name": "Cảng hải tặc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 139,
+    "name": "Hành tinh Potaufeu",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 140,
+    "name": "Hang động Potaufeu",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 141,
+    "name": "Con đường rắn độc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 142,
+    "name": "Con đường rắn độc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 143,
+    "name": "Con đường rắn độc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 144,
+    "name": "Hoang mạc",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 145,
+    "name": "Võ Đài Siêu Cấp",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 146,
+    "name": "Tây Karin",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 147,
+    "name": "Sa Mạc",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 148,
+    "name": "Lâu đài Lychee",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 149,
+    "name": "Thành Phố Santa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 150,
+    "name": "Lôi đài",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 151,
+    "name": "Hành Tinh Bóng Tối",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 152,
+    "name": "Vùng Đất Băng Giá",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 153,
+    "name": "Lãnh địa Bang Hội",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 154,
+    "name": "Hành tinh Bill",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 155,
+    "name": "Hành tinh ngục tù",
+    "planetId": 0,
+    "safeZone": false
+  },
+  {
+    "id": 156,
+    "name": "Tây thánh địa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 157,
+    "name": "Đông thánh địa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 158,
+    "name": "Bắc thánh địa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 159,
+    "name": "Nam thánh Địa",
+    "planetId": 2,
+    "safeZone": false
+  },
+  {
+    "id": 160,
+    "name": "Khu hang động",
+    "planetId": 2,
+    "safeZone": false
+  }
+]

@@ -393,6 +393,11 @@ public class ManHinhDoiHoaCuc implements Screen {
     }
 
     public void checkQuaMap() {
+        if (Gdx.input.isKeyJustPressed(Input.Keys.M)) {
+            ThongTinChuyenMap info = new ThongTinChuyenMap(hud.getDuLieuNguoiChoi(),nhanVat, "doihoacuc",hud,camManager, map, mapLangAru);
+            game.setScreen(new ManHinhSplash(game, new ManHinhMapDaNang(game, info, 2)));
+            return;
+        }
         if (nhanVat.getX()<-5-nhanVat.getRong() && nhanVat.getY()<300) {
             ThongTinChuyenMap info = new ThongTinChuyenMap(hud.getDuLieuNguoiChoi(),nhanVat, "doihoacuc",hud,camManager, map, mapLangAru);
             game.setScreen(new ManHinhSplash(game, new ManHinhLangAru(game, info)));
