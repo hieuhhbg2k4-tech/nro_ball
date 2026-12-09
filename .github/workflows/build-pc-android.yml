@@ -30,7 +30,9 @@ jobs:
       - name: Build Windows x64 Package & JAR
         run: |
           chmod +x gradlew
-          ./gradlew :lwjgl3:packageWinX64 :lwjgl3:jarWin --no-daemon 2>&1 | tee win_build.log
+          set -o pipefail
+          ./gradlew :lwjgl3:jarWin :lwjgl3:packageWinX64 --no-daemon 2>&1 | tee win_build.log
+          ls -la lwjgl3/build/libs/ lwjgl3/build/construo/dist/ || true
 
       - name: Upload Windows Artifact
         uses: actions/upload-artifact@v4
@@ -41,8 +43,11 @@ jobs:
             lwjgl3/build/libs/*-win.jar
 
       - name: Summary on failure
-        if: failure()
-        run: tail -n 60 win_build.log >> $GITHUB_STEP_SUMMARY || true
+        if: always()
+        run: |
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 60 win_build.log >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY
 
   build-android:
     runs-on: ubuntu-latest
@@ -53,8 +58,10 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
-      - name: Install Android SDK 35
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+      - name: Accept Android Licenses & Install SDK 35
+        run: |
+          yes | sdkmanager --licenses >/dev/null 2>&1 || true
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
       - name: Create secrets.properties
         run: |
@@ -69,6 +76,7 @@ jobs:
       - name: Build Android APK
         run: |
           chmod +x gradlew
+          set -o pipefail
           ./gradlew :android:assembleDebug --no-daemon 2>&1 | tee android_build.log
 
       - name: Upload Android APK Artifact
@@ -78,5 +86,8 @@ jobs:
           path: android/build/outputs/apk/debug/*.apk
 
       - name: Summary on failure
-        if: failure()
-        run: tail -n 60 android_build.log >> $GITHUB_STEP_SUMMARY || true
+        if: always()
+        run: |
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 60 android_build.log >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY
