@@ -1,4 +1,4 @@
-chupackage com.dang.dragonboy.lwjgl3;
+package com.dang.dragonboy.lwjgl3;
 
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
